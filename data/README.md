@@ -4,7 +4,7 @@ This project uses the **E-commerce Sales Data 2023-24** dataset from Kaggle.
 
 ## Getting the Data
 
-### Automatic Download (Recommended)
+### Automatic Download
 The notebook automatically downloads data using `kagglehub`. Just run the notebook!
 
 ### Manual Download
