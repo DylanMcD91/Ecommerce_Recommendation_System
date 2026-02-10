@@ -8,7 +8,6 @@ This document provides detailed explanations of every cell in the recommendation
 
 ### Cell 1.1 - Package Imports
 
-**What it does:**
 ```python
 import numpy as np
 import pandas as pd
@@ -154,6 +153,8 @@ df_interactions = pd.read_csv(config.INTERACTION_FILE_PATH)
 - Dataset shape and columns
 - Sample interactions
 - Distribution of interaction types (view/like/purchase)
+
+**NOTE:** The product_details.csv file is accessed locally in this code due to connection errors. This is the only required modification if this system is to be reproduced. 
 
 **Key insight:** This dataset has behavioral signals but NO item linkage to purchase dataset.
 
