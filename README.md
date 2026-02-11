@@ -87,31 +87,6 @@ Evaluated on 100 test users with 5 recommendations each:
 - **28.4%** catalog coverage (broad exposure)
 - **+16.2%** engagement lift (validates user weighting)
 
-## 🛠️ Technical Stack
-
-- **Python 3.9+**
-- **pandas & numpy**: Data manipulation
-- **scikit-learn**: Feature encoding, scaling, similarity metrics
-- **matplotlib & seaborn**: Visualization
-- **Jupyter**: Interactive development
-- **kagglehub**: Dataset management
-
-## 📁 Project Structure
-```
-.
-├── notebooks/
-│   ├── recommendation_system_final.ipynb       # Main implementation
-│   └── recommendation_system_educational.ipynb # Heavily commented version
-├── docs/
-│   ├── CELL_BY_CELL_EXPLANATION.md            # Complete code walkthrough
-│   └── ...                                     # Additional documentation
-├── images/                                     # Evaluation plots, screenshots
-├── data/
-│   └── README.md                               # Dataset instructions
-├── requirements.txt                            # Dependencies
-└── README.md                                   # This file
-```
-
 ## 📚 Documentation
 
 - **[Complete Code Walkthrough](docs/CELL_BY_CELL_EXPLANATION.md)**: Line-by-line explanation of every cell
@@ -138,25 +113,6 @@ This project demonstrates:
 - Interactive visualization
 - Professional project structure
 
-## 🔮 Future Enhancements
-
-**Short-term:**
-- Temporal weighting (recent interactions matter more)
-- Diversity constraints in generation
-- A/B testing framework
-
-**Advanced:**
-- Matrix factorization (SVD/ALS)
-- Neural collaborative filtering
-- Graph-based recommendations
-- Deep learning embeddings
-
-**Production:**
-- REST API with FastAPI
-- Redis caching for real-time serving
-- Dockerized deployment
-- Model monitoring and drift detection
-
 ## 👤 Contact
 
 **Dylan McDowell**
@@ -168,10 +124,9 @@ This project demonstrates:
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+## Source
 
 - **Dataset:** [E-commerce Sales Data 2023-24](https://www.kaggle.com/datasets/ahmedaliraja/e-commerece-sales-data-2023-24) by Ahmed Ali Raja
-- **Inspiration:** Production recommendation systems at Netflix, Amazon, Spotify
 
 ---
 
